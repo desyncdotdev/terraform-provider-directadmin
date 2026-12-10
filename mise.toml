@@ -1,0 +1,18 @@
+[tools]
+go = "1.27.4"
+opentofu = "1.13.11"
+goreleaser = "2.20.5"
+"aqua:golangci/golangci-lint" = "2.15.0"
+
+[env]
+# The tests run on OpenTofu and use the provider address of the OpenTofu registry.
+TF_ACC_PROVIDER_NAMESPACE = "desyncdotdev"
+TF_ACC_PROVIDER_HOST = "registry.opentofu.org"
+
+[tasks.test]
+description = "Run the tests against a fake DirectAdmin API (no server needed)"
+run = "TF_ACC_TERRAFORM_PATH=\"$(mise which tofu)\" go test ./..."
+
+[tasks.lint]
+description = "Lint and check formatting"
+run = ["golangci-lint run", "go mod tidy -diff", "test -z \"$(gofmt -l $(git ls-files '*.go'))\""]
