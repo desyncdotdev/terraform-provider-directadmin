@@ -15,9 +15,14 @@ that way. Add a resource only when it is needed, not because the API has it.
 ## Private information
 
 This repository is public. Never write anything about a real DirectAdmin server or account in it:
-no server addresses, usernames, domain names anyone owns, certificates or keys. Use `example.com`
-and `da.example.com` instead. This goes for code, tests, docs, commit messages, pull request
-titles and descriptions, comments, issues and release notes.
+no server addresses, hostnames, usernames, reseller or user account names, domain names anyone
+owns or manages, IP addresses, certificates, keys or login keys. Use `example.com`,
+`da.example.com` and addresses from `192.0.2.0/24` instead. This goes for code, tests, examples,
+docs, commit messages, pull request titles and descriptions, comments, issues and release notes.
+
+Results of a test against a real server stay out of the repository and out of pull requests:
+report them only to the person you work with. Before every commit, push, pull request, comment or
+issue, check the text for real servers, domains and account details.
 
 ## The API
 
