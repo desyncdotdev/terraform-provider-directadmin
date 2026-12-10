@@ -1,8 +1,8 @@
 # OpenTofu provider for DirectAdmin
 
-Install the TLS certificate of a domain on a [DirectAdmin](https://www.directadmin.com) server with OpenTofu, such as a [Cloudflare origin certificate](https://developers.cloudflare.com/ssl/origin-configuration/origin-ca/). It works with Terraform too.
+Manage a [DirectAdmin](https://www.directadmin.com) server with OpenTofu. It works with Terraform too.
 
-That is all it does: it has one resource and no data sources.
+For now it only installs the TLS certificate of a domain, such as a [Cloudflare origin certificate](https://developers.cloudflare.com/ssl/origin-configuration/origin-ca/). Need something else? [Open an issue](https://github.com/desyncdotdev/terraform-provider-directadmin/issues) or a pull request.
 
 ```hcl
 terraform {
