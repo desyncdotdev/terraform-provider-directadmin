@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.1.2](https://github.com/desyncdotdev/terraform-provider-directadmin/compare/v0.1.1...v0.1.2) (2026-12-17)
+
+
+### 📦 Dependencies
+
+* update dependency aqua:golangci/golangci-lint to v2.16.0 ([#16](https://github.com/desyncdotdev/terraform-provider-directadmin/issues/16)) ([eea3682](https://github.com/desyncdotdev/terraform-provider-directadmin/commit/eea368278579869d3467f395d4c6880c7a3f28e1))
+* update dependency goreleaser to v2.20.6 ([#19](https://github.com/desyncdotdev/terraform-provider-directadmin/issues/19)) ([e26965e](https://github.com/desyncdotdev/terraform-provider-directadmin/commit/e26965ed5091898debff865f2e780b45cb78667f))
+* update googleapis/release-please-action action to v5.0.2 ([#15](https://github.com/desyncdotdev/terraform-provider-directadmin/issues/15)) ([6200d87](https://github.com/desyncdotdev/terraform-provider-directadmin/commit/6200d877bd2c51f7ec3af9f7f711b573f001b8b1))
+
+
+### 🤖 CI
+
+* check the workflows with arbitre ([#20](https://github.com/desyncdotdev/terraform-provider-directadmin/issues/20)) ([64dae8a](https://github.com/desyncdotdev/terraform-provider-directadmin/commit/64dae8aac08fd5a9e21f8f3202a76354ef06f3e3))
+
 ## [0.1.1](https://github.com/desyncdotdev/terraform-provider-directadmin/compare/v0.1.0...v0.1.1) (2026-12-16)
 
 
