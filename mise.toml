@@ -2,7 +2,7 @@
 go = "1.27.5"
 opentofu = "1.13.11"
 goreleaser = "2.20.5"
-"aqua:golangci/golangci-lint" = "2.15.0"
+"aqua:golangci/golangci-lint" = "2.16.0"
 
 [env]
 # The tests run on OpenTofu and use the provider address of the OpenTofu registry.
