@@ -1,7 +1,7 @@
 [tools]
 go = "1.27.5"
 opentofu = "1.13.12"
-goreleaser = "2.20.6"
+goreleaser = "2.20.7"
 "aqua:golangci/golangci-lint" = "2.16.0"
 
 [env]
